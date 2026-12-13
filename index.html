@@ -3,83 +3,189 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0f5f63" />
-    <meta name="description" content="Studywork is a Windows app for Texas grades 6 to 8 practice. A parent locks the laptop to Studywork, and the student answers real TEKS questions." />
-    <title>Studywork: TEKS practice for grades 6 to 8</title>
+    <meta name="theme-color" content="#0b0e14" />
+    <meta name="description" content="Recess is a Windows app for Texas grades 6 to 8. A parent locks the laptop to Recess, the student practices real TEKS questions, and the games open when the day's work is done." />
+    <meta property="og:title" content="Recess: earn your recess" />
+    <meta property="og:description" content="TEKS practice for grades 6 to 8 on a Windows laptop that stays on task. The games open when the day's work is done." />
+    <meta property="og:image" content="https://krishngohel.github.io/Recess/og.jpg" />
+    <meta property="og:type" content="website" />
+    <title>Recess: TEKS practice for grades 6 to 8</title>
+    <link rel="canonical" href="https://krishngohel.github.io/Recess/" />
+    <meta property="og:url" content="https://krishngohel.github.io/Recess/" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
+    <script>document.documentElement.classList.add("js");</script>
   </head>
   <body>
     <header class="nav">
       <div class="wrap">
-        <a class="brand" href="index.html"><img src="favicon.svg" alt="" width="34" height="34" /><span>Studywork</span></a>
+        <a class="brand" href="index.html"><img src="img/lockup.svg" alt="Recess" width="120" height="34" /></a>
         <nav class="nav-links" aria-label="Page sections">
+          <a href="#how">How it works</a>
+          <a href="#parents">For parents</a>
           <a href="#lock">The lock</a>
-          <a href="#download">Download</a>
-          <a href="#pricing">Pricing</a>
+          <a href="#price">Price</a>
+          <a class="btn small" href="#download">Download</a>
         </nav>
       </div>
     </header>
 
     <main>
       <div class="wrap hero">
-        <h1>Practice for Texas grades 6 to 8, on a laptop that stays on task.</h1>
-        <div class="hero-row">
-          <div>
-            <p class="lede">A parent locks the family Windows laptop to Studywork. The student answers real TEKS questions in math, reading, science and social studies, and the games open once they have answered one question correctly in each subject that day.</p>
-            <p>A missed question shows how a similar problem is solved, so the student learns the method and then tries again. Each student has their own progress, and the parent sees it without a login.</p>
-            <div class="cta">
-              <a class="button" href="https://github.com/krishngohel/Studywork-Website/releases/latest/download/Studywork-Setup-x64.exe">Download for Windows</a>
-              <a href="#download">Portable, Mac and tablets</a>
-            </div>
-            <p class="fine">Windows 10 or 11, 64-bit. About 113 MB.</p>
+        <div>
+          <p class="eyebrow">For Texas families with students in grades 6 to 8</p>
+          <h1>Earn your <span class="earned">recess.</span></h1>
+          <p class="lede">Recess is a Windows app. You lock the family laptop to it, your child works through real TEKS practice in math, reading, science and social studies, and the games open when today's work is done.</p>
+          <div class="cta">
+            <a class="btn" href="https://github.com/krishngohel/Recess/releases/latest/download/Studywork-Setup-x64.exe">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M2 3.6l6.5-.9v6.6H2zm7.4-1L18 1.4v7.9H9.4zM2 10.7h6.5v6.6L2 16.4zm7.4 0H18v7.9l-8.6-1.2z"/></svg>
+              Download for Windows
+            </a>
+            <a href="#download">Other downloads</a>
           </div>
-          <div class="sheet" aria-label="Example of a missed question and its worked example">
-            <div class="sheet-part mine">
-              <h2>The student's question</h2>
-              <p class="q">A shirt costs $40 and is discounted 25%. What is the sale price in dollars?</p>
-              <p class="withheld">They answer 35. That is wrong, so Studywork does not show 30. It shows a different problem instead.</p>
-            </div>
-            <div class="sheet-part">
-              <h2>A worked example with different numbers</h2>
-              <p class="q">A $60 jacket is discounted 25%. What is the sale price in dollars?</p>
-              <ol>
-                <li>Find the discount first: 25% of $60 is 0.25 &times; 60 = $15.</li>
-                <li>Subtract the discount from the original price: 60 &minus; 15 = 45, so the sale price is $45.</li>
-              </ol>
-              <p class="answer"><span class="tick">Method:</span> find the discount, then subtract it.</p>
-            </div>
+          <p class="fine">Windows 10 or 11, 64-bit. 5 days free, then $8 a month or $69 a year for the whole family.</p>
+        </div>
+
+        <div class="today is-open" id="today" aria-label="Example: a student's day in Recess">
+          <div class="today-head">
+            <h2>Today</h2>
+            <span class="today-count"><span data-count>4</span> of 4 done</span>
           </div>
+          <ol>
+            <li class="done"><span class="ring"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 7.4l2.6 2.6L11 4.4" fill="none" stroke="#2a1a05" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="subj"><span class="dot" style="background:var(--math)"></span>Math</span><span class="tally">3 / 3</span></li>
+            <li class="done"><span class="ring"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 7.4l2.6 2.6L11 4.4" fill="none" stroke="#2a1a05" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="subj"><span class="dot" style="background:var(--ila)"></span>Reading</span><span class="tally">3 / 3</span></li>
+            <li class="done"><span class="ring"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 7.4l2.6 2.6L11 4.4" fill="none" stroke="#2a1a05" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="subj"><span class="dot" style="background:var(--science)"></span>Science</span><span class="tally">3 / 3</span></li>
+            <li class="done"><span class="ring"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 7.4l2.6 2.6L11 4.4" fill="none" stroke="#2a1a05" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="subj"><span class="dot" style="background:var(--social)"></span>Social Studies</span><span class="tally">3 / 3</span></li>
+          </ol>
+          <div class="gate">
+            <span class="gate-icon">
+              <svg class="shut" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="currentColor"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+              <svg class="open" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="currentColor"/><path d="M8.5 10.5V7a3.5 3.5 0 0 1 6.9-.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <div><strong data-gate-title>Recess is open</strong><span data-gate-text>All five games are unlocked for today.</span></div>
+          </div>
+          <p class="today-note">The usual day: 3 right answers in one section of each subject. You can change it.</p>
         </div>
       </div>
 
+      <div class="wrap hero-shot">
+        <figure class="shot reveal">
+          <img src="img/home.webp" width="1600" height="869" alt="The Recess home screen during study lock: four subject cards, a Today list with Math done and Reading next, a locked Game Zone, and a weekly family leaderboard." fetchpriority="high" />
+          <figcaption>A student's home screen while the lock is on. The Game Zone stays locked until the day's sections are done.</figcaption>
+        </figure>
+      </div>
+
+      <section id="how">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>How a day goes</h2>
+            <p>Set it up once: a parent account, a Parent PIN and a profile for each student. Then each day is three steps.</p>
+          </div>
+          <ol class="steps">
+            <li class="step reveal">
+              <div class="step-text">
+                <p class="step-num">You</p>
+                <h3>Start the lock</h3>
+                <p>Pick whose turn it is and press Start study lock. Recess fills the screen and stays there. Starting it takes no PIN, and only your Parent PIN ends it.</p>
+                <p>The same screen shows how your child did today and this week.</p>
+              </div>
+              <figure class="shot"><img src="img/start-lock.webp" width="1200" height="687" alt="The Start study lock screen for a student named Maya, with a summary of time studied, questions answered and accuracy for today and this week." loading="lazy" /></figure>
+            </li>
+            <li class="step reveal">
+              <div class="step-text">
+                <p class="step-num">Your child</p>
+                <h3>Practice, with help after a miss</h3>
+                <p>Questions follow the Texas TEKS for their grade, and every skill shows its standard number. A wrong answer is explained. In math, Recess works a similar problem step by step, then asks the same question again.</p>
+              </div>
+              <figure class="shot"><picture><source media="(max-width: 640px)" srcset="img/worked-example-steps.webp" width="800" height="867" /><img src="img/worked-example.webp" width="1600" height="597" alt="After a wrong answer, Recess asks the student to try the same question again and shows a worked example of a similar problem, the absolute value of negative 13, in three steps." loading="lazy" /></picture></figure>
+            </li>
+            <li class="step reveal">
+              <div class="step-text">
+                <p class="step-num">Then</p>
+                <h3>Recess</h3>
+                <p>When each subject has a finished section, the Game Zone opens: Penalty Shootout, Blitz 90, Dragon's Hoard, Rocket Climb and Battle Grove.</p>
+                <p>Right answers also earn points and coins for avatars and badges, and the family has a weekly leaderboard.</p>
+              </div>
+              <figure class="shot"><img src="img/games-open.webp" width="1600" height="869" alt="The home screen after the day's work: the Game Zone reads Open, pick a game to play, with five games shown." loading="lazy" /></figure>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="parents">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>The Parent area is yours</h2>
+            <p>It opens with your Parent PIN, even while the lock is on. Your child cannot change these settings.</p>
+          </div>
+          <div class="parents">
+            <figure class="shot reveal"><img src="img/parent-settings.webp" width="1400" height="898" alt="Parent area settings: course level for math and reading, and the Game Zone gate with the choices Finish sections, One question each and Always open." loading="lazy" /></figure>
+            <ul class="ticks reveal">
+              <li><strong>Choose when games open.</strong> Finish a section in each subject, get one question right in each, or leave them open. Pick which subjects count.</li>
+              <li><strong>See the work.</strong> Time studied, questions answered, accuracy, skills mastered and the ones that need work.</li>
+              <li><strong>Every session is kept,</strong> with right and wrong counts for each section.</li>
+              <li><strong>Set the course level</strong> for math and reading.</li>
+              <li><strong>Up to 3 students,</strong> each with their own grade and progress.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       <section id="lock">
         <div class="wrap">
-          <h2>What the study lock stops, and what it does not</h2>
-          <div class="cols">
-            <div>
+          <div class="section-head">
+            <h2>What the lock stops, and what it cannot</h2>
+            <p>We would rather tell you the limits now than have you find them.</p>
+          </div>
+          <div class="split">
+            <div class="panel reveal">
               <h3>While the lock is on</h3>
-              <ul>
-                <li>Studywork fills the screen and stays in front of other windows.</li>
-                <li>The Windows key, Win+Tab, Alt+Tab, Alt+Esc and Ctrl+Esc do nothing (version 3.23 and newer).</li>
-                <li>If a touchpad swipe, Task View or a minimise moves the window away, it comes back.</li>
+              <ul class="ticks">
+                <li>Recess fills the screen and stays in front of other windows.</li>
+                <li>The Windows key, Alt+Tab, Alt+Esc, Ctrl+Esc and Alt+F4 do nothing.</li>
+                <li>If a touchpad swipe or Task View moves the window away, it comes back.</li>
                 <li>Closing the window, reloading and developer tools are blocked.</li>
-                <li>Only the parent PIN ends the lock. Five wrong guesses start a wait that doubles each round, up to 15 minutes.</li>
+                <li>Restarting the laptop brings the lock back.</li>
+                <li>Only your Parent PIN ends it. Five wrong guesses start a wait that doubles each round, up to 15 minutes.</li>
               </ul>
             </div>
-            <div>
+            <div class="panel reveal">
               <h3>What it cannot do</h3>
-              <ul>
+              <ul class="ticks no">
                 <li>Ctrl+Alt+Del still opens the Windows security screen. No app can block it.</li>
                 <li>It does not stop a student from shutting the laptop down or signing out.</li>
                 <li>It does not lock other Windows accounts on the same laptop.</li>
-                <li>It is not a school-grade lockdown. For one, Windows Assigned Access can limit a laptop to a single app.</li>
+                <li>It is not a school-grade lockdown. For that, Windows Assigned Access can limit a laptop to a single app.</li>
               </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="price">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>One price for the family</h2>
+          </div>
+          <div class="panel price-card reveal">
+            <div>
+              <span class="trial-chip">5 days free to start</span>
+              <p class="price-big">$8 <small>a month</small></p>
+              <p class="price-alt">or $69 a year</p>
+              <ul class="ticks">
+                <li>Up to 3 students</li>
+                <li>One parent account</li>
+                <li>Every course and every game</li>
+              </ul>
+            </div>
+            <div>
+              <p>The free trial is for a family's first subscription. A card is needed to start it, and each card gets one trial. When the 5 days end, the plan you picked starts and the card is charged, unless you cancel first in the Parent area.</p>
+              <p>Without a subscription, Recess has a small free sample of each subject and each game.</p>
+              <div class="note">
+                <p><strong>Payments are not switched on yet.</strong> Until they are, nothing is charged and the whole app is open. The app will tell you before it asks for a card.</p>
+              </div>
             </div>
           </div>
         </div>
@@ -87,67 +193,70 @@
 
       <section id="download">
         <div class="wrap">
-          <h2>Download</h2>
-          <div class="table-scroll">
-            <table>
-              <thead>
-                <tr><th scope="col">Version</th><th scope="col">Size</th><th scope="col">Notes</th><th scope="col"><span class="visually">Download</span></th></tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <th scope="row">Windows installer</th>
-                  <td class="num">113 MB</td>
-                  <td>Recommended. Updates itself in the background and installs the new version when you close the app.</td>
-                  <td><a class="button" href="https://github.com/krishngohel/Studywork-Website/releases/latest/download/Studywork-Setup-x64.exe">Download</a></td>
-                </tr>
-                <tr>
-                  <th scope="row">Windows portable</th>
-                  <td class="num">113 MB</td>
-                  <td>Runs without installing. It cannot update itself, so download it again for each new version.</td>
-                  <td><a class="button plain" href="https://github.com/krishngohel/Studywork-Website/releases/latest/download/Studywork-Portable-x64.exe">Download</a></td>
-                </tr>
-                <tr>
-                  <th scope="row">Mac (older build)</th>
-                  <td class="num">230 MB</td>
-                  <td>This is an older version and does not have the lock changes or recent features. It is not signed. A current Mac build is not available yet.</td>
-                  <td><a class="button plain" href="https://github.com/krishngohel/Studywork-Website/releases/latest/download/Studywork-universal.dmg">Download</a></td>
-                </tr>
-                <tr>
-                  <th scope="row">iPad and Android tablets</th>
-                  <td class="num">None</td>
-                  <td>Not available yet.</td>
-                  <td></td>
-                </tr>
-              </tbody>
-            </table>
+          <div class="section-head">
+            <h2>Download</h2>
+            <p>For Windows 10 or 11, 64-bit.</p>
           </div>
-          <p class="warn">The installers are not code-signed yet, so Windows SmartScreen may warn you. Choose More info, then Run anyway. Download Studywork only from this page.</p>
+          <div class="downloads">
+            <div class="panel dl reveal">
+              <div class="dl-top"><h3>Windows installer <span class="tag">Recommended</span></h3><span class="size">About 114 MB</span></div>
+              <p>Updates itself in the background and installs the new version when you close the app.</p>
+              <a class="btn" href="https://github.com/krishngohel/Recess/releases/latest/download/Studywork-Setup-x64.exe">Download installer</a>
+            </div>
+            <div class="panel dl reveal">
+              <div class="dl-top"><h3>Windows portable</h3><span class="size">About 114 MB</span></div>
+              <p>Runs without installing. It cannot update itself, so download it again for each new version.</p>
+              <a class="btn glass" href="https://github.com/krishngohel/Recess/releases/latest/download/Studywork-Portable-x64.exe">Download portable</a>
+            </div>
+          </div>
+          <p class="other">Mac, iPad and Android tablets: not available yet.</p>
+
+          <div class="panel smartscreen reveal">
+            <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l7.5 3v6c0 4.6-3.2 8.6-7.5 10-4.3-1.4-7.5-5.4-7.5-10v-6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 8v5M12 16.2v.3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span>
+            <div>
+              <h3>If Windows shows a blue warning</h3>
+              <p>Recess is not code-signed yet, so Windows SmartScreen may say "Windows protected your PC" the first time. Choose <kbd>More info</kbd>, then <kbd>Run anyway</kbd>.</p>
+              <p>Recess used to be called Studywork, so the file and the warning still show that name. Download it only from this page.</p>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section id="pricing">
+      <section id="data">
         <div class="wrap">
-          <h2>Pricing</h2>
-          <p class="price">5 days free, then $8 a month or $69 a year per family</p>
-          <p>The free trial is for a family’s first subscription. A card is needed to start it. When the 5 days end the plan you chose begins and your card is charged, unless you cancel first.</p>
-          <p>That is the plan for Studywork Family: every course and all the games, for up to 3 students with one parent account. Subscriptions are not switched on in the current app, so nothing is charged and everything is open. If that changes, the app will tell you before it asks for anything.</p>
-        </div>
-      </section>
-
-      <section id="privacy">
-        <div class="wrap">
-          <h2>Where the data lives</h2>
-          <p>Student profiles, progress and study sessions are saved on the laptop, in a local database, and practice works with no internet. A parent can also sign in to an account to back up progress and join study groups. The account is optional, and without it a forgotten PIN cannot be reset by email.</p>
+          <div class="section-head">
+            <h2>Your family's data</h2>
+          </div>
+          <div class="split">
+            <div class="reveal">
+              <p>Progress is saved on the laptop, and practice works without internet. Your parent account backs it up, lets you reset a forgotten PIN by email, and is needed for the study lock and for study groups.</p>
+              <p>There are no ads, and we do not sell data.</p>
+            </div>
+            <div class="reveal">
+              <p>On leaderboards and in study groups, other people see a random nickname, never your child's name, grade or answers.</p>
+              <p><a href="privacy.html">Read the privacy page</a></p>
+            </div>
+          </div>
         </div>
       </section>
     </main>
 
     <footer>
       <div class="wrap">
-        <p>Studywork is an independent product. It is not a Texas Education Agency or school district product.</p>
-        <p><a href="https://github.com/krishngohel/Studywork-Website/releases">All releases and release notes</a></p>
-        <p><a href="terms.html">Terms</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="refunds.html">Refunds and cancellation</a></p>
+        <div>
+          <img src="img/lockup.svg" alt="Recess" width="92" height="26" />
+          <p>Recess is an independent product. It is not a Texas Education Agency or school district product.</p>
+          <p><a href="https://github.com/krishngohel/Recess/releases">All releases and release notes</a></p>
+        </div>
+        <nav aria-label="Legal">
+          <a href="terms.html">Terms</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="refunds.html">Refunds and cancellation</a>
+          <a href="mailto:gohel.krishn@gmail.com">Contact</a>
+        </nav>
       </div>
     </footer>
+
+    <script src="site.js" defer></script>
   </body>
 </html>
