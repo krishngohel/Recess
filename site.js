@@ -23,7 +23,7 @@
   var text = card.querySelector("[data-gate-text]");
   var openTitle = title.textContent, openText = text.textContent;
   card.classList.remove("is-open");
-  rows.forEach(function (li) { li.classList.remove("done"); li.querySelector(".tally").textContent = "0 / 3"; });
+  rows.forEach(function (li) { li.classList.remove("done"); li.querySelector(".tally").textContent = "0 / 10"; });
   count.textContent = "0";
   title.textContent = "Game Zone is locked";
   text.textContent = "Finish a section in each subject.";
@@ -31,7 +31,7 @@
   function next() {
     if (i < rows.length) {
       rows[i].classList.add("done");
-      rows[i].querySelector(".tally").textContent = "3 / 3";
+      rows[i].querySelector(".tally").textContent = "10 / 10";
       i += 1;
       count.textContent = String(i);
       setTimeout(next, i < rows.length ? 520 : 700);
