@@ -90,3 +90,7 @@ footer p { margin-bottom: var(--s2); }
 .visually { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 .cta a:not(.button) { min-height: 44px; display: inline-flex; align-items: center; }
+
+main section > h2 + p, main section > ul { max-width: 66ch; }
+main section > h2 { font-size: var(--t2); margin: var(--s4) 0 var(--s2); }
+.placeholder { color: var(--orange); }
