@@ -276,3 +276,21 @@ footer nav a { color: var(--text-2); min-height: 36px; display: inline-flex; ali
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* Feature rows: screenshots beside a short list */
+.feature { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: var(--s5); align-items: start; }
+.feature.flip { grid-template-columns: minmax(0, .75fr) minmax(0, 1.25fr); }
+.feature.games { grid-template-columns: minmax(0, .55fr) minmax(0, 1.45fr); align-items: center; }
+.feature.games .section-head { margin-bottom: var(--s4); }
+.feature.games p { color: var(--text-2); }
+.stack { display: grid; gap: var(--s4); }
+.profile-col { display: grid; gap: var(--s5); }
+.shot.narrow { max-width: 360px; }
+.shot.podium { max-width: 460px; }
+.wide-gap { margin-top: var(--s5); max-width: 900px; margin-inline: auto; }
+.parents .stack { align-self: start; }
+@media (max-width: 900px) {
+  .feature, .feature.flip, .feature.games { grid-template-columns: minmax(0, 1fr); gap: var(--s4); }
+  .feature.flip .stack { order: -1; }
+  .shot.narrow { max-width: 300px; }
+}
